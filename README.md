@@ -51,9 +51,9 @@ Displays real-time platform impact statistics such as:
 ## 🧰 Tech Stack
 
 **Frontend:** HTML, CSS, JavaScript
-**Backend:** Node.js / Express 
+**Backend:** Node.js with Express 
 **Database:** MongoDB
-**Authentication:** Session / JWT based login
+**Authentication:** JSON Web Token (JWT) authentication
 
 ---
 
