@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="browse-listings">
+  <div class="container">
+    <h2 class="section-title">Admin Dashboard</h2>
+    <p class="section-subtitle">Manage NGOs</p>
+
+    <h3 style="margin-top:40px;">Unverified NGOs</h3>
+    <div id="unverifiedNGOs" class="listings-grid"></div>
+
+    <h3 style="margin-top:40px;">Verified NGOs</h3>
+    <div id="verifiedNGOs" class="listings-grid"></div>
+
+    <div style="margin-top:40px; text-align:center;">
+      <button id="logoutBtn" class="btn btn-outline btn-large">
+        Logout
+      </button>
+    </div>
+  </div>
+</section>
+
+<script src="admin.js"></script>
+</body>
+</html>

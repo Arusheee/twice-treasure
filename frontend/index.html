@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twice Treasure - Give Your Clothes a Second Life</title>
+    <meta name="description" content="Buy, sell, or donate clothes and make a difference. Connect with buyers or NGOs and promote sustainability.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <div class="logo">
+                <span class="logo-icon">🌿</span>
+                <span class="logo-text">Twice Treasure</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="buy.html" class="nav-link">Buy</a></li>
+                <li><a href="sell.html" class="nav-link">Sell</a></li>
+                <li><a href="#donate" class="nav-link">Donate</a></li>
+                <li><a href="#ngos" class="nav-link">NGOs</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions" id="authButtons">
+  <a href="login.html" class="btn btn-secondary">Login</a>
+  <a href="signup.html" class="btn btn-primary">Sign Up</a>
+</div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background"></div>
+        <div class="container hero-content">
+            <div class="hero-text fade-in">
+                <h1 class="hero-title">Give Your Clothes a Second Life</h1>
+                <p class="hero-subtitle">Buy, sell, or donate clothes and make a difference.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large">Start Donating</button>
+                    <button class="btn btn-outline btn-large">Explore Listings</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Three simple steps to make an impact</p>
+            <div class="steps-grid">
+                <div class="step-card fade-in-up">
+                    <div class="step-icon">
+                        <img src="images/upload-icon.png" alt="Upload clothes" id="uploadIcon">
+                    </div>
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">Upload Your Clothes</h3>
+                    <p class="step-description">Take photos and add details about the clothes you want to sell or donate.</p>
+                </div>
+                <div class="step-card fade-in-up">
+                    <div class="step-icon">
+                        <img src="images/choose-icon.png" alt="Choose option" id="chooseIcon">
+                    </div>
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">Choose to Sell or Donate</h3>
+                    <p class="step-description">Set a price for selling or mark items for donation to verified NGOs.</p>
+                </div>
+                <div class="step-card fade-in-up">
+                    <div class="step-icon">
+                        <img src="images/connect-icon.png" alt="Connect" id="connectIcon">
+                    </div>
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">Connect with Buyers or NGOs</h3>
+                    <p class="step-description">Match with interested buyers or verified NGOs who need your items.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Browse Listings Section -->
+    <section class="browse-listings" id="buy">
+        <div class="container">
+            <h2 class="section-title">Browse Listings</h2>
+            <p class="section-subtitle">Discover pre-loved treasures</p>
+            
+            <div class="filters">
+                <select class="filter-select">
+                    <option>All Categories</option>
+                    <option>Jackets</option>
+                    <option>Dresses</option>
+                    <option>Sweaters</option>
+                    <option>Accessories</option>
+                </select>
+                <select class="filter-select">
+                    <option>All Sizes</option>
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select>
+                <select class="filter-select">
+                    <option>All Locations</option>
+                    <option>Mumbai</option>
+                    <option>Delhi</option>
+                    <option>Bangalore</option>
+                    <option>Chennai</option>
+                </select>
+            </div>
+
+            <div class="listings-grid">
+            </div>
+
+            <div class="view-all-container" id="listingsContainer">
+                <button class="btn btn-outline btn-large">View All Listings</button>
+            </div>
+           <div id="itemImages"></div>
+ 
+        </div>
+    </section>
+
+    <!-- NGO Spotlight Section -->
+    <section class="ngo-spotlight" id="ngos">
+        <div class="container">
+            <h2 class="section-title">NGO Spotlight</h2>
+            <p class="section-subtitle">Verified organizations making a difference</p>
+         <div class="ngo-grid" id="ngoContainer"></div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact" id="impact">
+        <div class="container">
+            <h2 class="section-title">Our Impact</h2>
+            <p class="section-subtitle">Together, we're making a difference</p>
+            
+            <div class="impact-grid">
+                <div class="impact-card fade-in-up">
+                    <div class="impact-icon">👕</div>
+                    <div class="impact-number" data-target="8200">0</div>
+                    <div class="impact-label">Clothes Donated</div>
+                </div>
+                <div class="impact-card fade-in-up">
+                    <div class="impact-icon">🏢</div>
+                    <div class="impact-number" data-target="87">0</div>
+                    <div class="impact-label">NGOs Supported</div>
+                </div>
+                <div class="impact-card fade-in-up">
+                    <div class="impact-icon">👥</div>
+                    <div class="impact-number" data-target="15000">0</div>
+                    <div class="impact-label">Lives Impacted</div>
+                </div>
+                <div class="impact-card fade-in-up">
+                    <div class="impact-icon">🌱</div>
+                    <div class="impact-number" data-target="42">0</div>
+                    <div class="impact-label">Tons CO₂ Saved</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <span class="logo-icon">🌿</span>
+                        <span class="logo-text">Twice Treasure</span>
+                    </div>
+                    <p class="footer-tagline">Where fashion meets compassion.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Connect</h4>
+                    <ul class="footer-links">
+                        <li><a href="#instagram">Instagram</a></li>
+                        <li><a href="#linkedin">LinkedIn</a></li>
+                        <li><a href="#twitter">Twitter</a></li>
+                        <li><a href="#facebook">Facebook</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Stay updated with our latest impact stories</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" class="newsletter-input">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Twice Treasure. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+     <div id="app"></div>
+    <script src="script.js"></script>
+</body>
+</html>
