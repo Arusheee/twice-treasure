@@ -23,7 +23,11 @@ exports.signup = async (req, res) => {
     res.json({ token, user });
 
   } catch (err) {
-    res.status(500).json({ msg: "Server error" });
+    console.error("Signup Error:", err);
+    res.status(500).json({
+      msg: "Server error",
+      error: err.message
+    });
   }
 };
 
