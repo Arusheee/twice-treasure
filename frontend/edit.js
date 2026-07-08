@@ -1,7 +1,7 @@
 const id = new URLSearchParams(window.location.search).get("id");
 
 async function loadItem() {
-  const res = await fetch("http://localhost:5000/api/items");
+  const res = await fetch("https://twice-treasure-backend.onrender.com/api/items");
   const items = await res.json();
   const item = items.find(i => i._id === id);
 
@@ -29,7 +29,7 @@ document.getElementById("editForm")
       formData.append("images", files[i]);
     }
 
-    await fetch(`http://localhost:5000/api/items/${id}`, {
+    await fetch(`https://twice-treasure-backend.onrender.com/api/items/${id}`, {
       method: "PUT",
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")

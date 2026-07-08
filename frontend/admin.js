@@ -9,7 +9,7 @@ if (!token || role !== "admin") {
 
 // load NGOs
 async function loadNGOs() {
-  const res = await fetch("http://localhost:5000/api/ngos");
+  const res = await fetch("https://twice-treasure-backend.onrender.com/api/ngos");
   const ngos = await res.json();
 
   const div = document.getElementById("ngoList");
@@ -36,7 +36,7 @@ async function loadNGOs() {
 
 async function verifyNGO(id) {
   const res = await fetch(
-    `http://localhost:5000/api/ngos/${id}/verify`,
+    `https://twice-treasure-backend.onrender.com/api/ngos/${id}/verify`,
     {
       method: "PATCH",
       headers: {

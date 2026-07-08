@@ -8,7 +8,7 @@ if (!id) {
 
 async function loadItem() {
   try {
-    const res = await fetch("http://localhost:5000/api/items");
+    const res = await fetch("https://twice-treasure-backend.onrender.com/api/items");
     const items = await res.json();
 
     const item = items.find(i => i._id === id);
@@ -28,7 +28,7 @@ async function loadItem() {
     imageContainer.innerHTML = "";
     item.images.forEach(img => {
       const image = document.createElement("img");
-      image.src = `http://localhost:5000${img}`;
+      image.src = `https://twice-treasure-backend.onrender.com${img}`;
       image.style.width = "200px";
       image.style.margin = "10px";
       imageContainer.appendChild(image);

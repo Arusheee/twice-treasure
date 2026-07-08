@@ -209,7 +209,7 @@ function setupNewsletter() {
 
     try {
       // Example: POST to backend - change URL if your route differs
-      const res = await fetch('http://localhost:5000/api/newsletter', {
+      const res = await fetch('https://twice-treasure-backend.onrender.com/api/newsletter', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email })
@@ -267,7 +267,7 @@ async function fetchItemsFromBackend() {
   console.log("Fetching items...");
 
   try {
-    const res = await fetch('http://localhost:5000/api/items');
+    const res = await fetch('https://twice-treasure-backend.onrender.com/api/items');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
     const data = await res.json();
@@ -282,7 +282,7 @@ async function fetchItemsFromBackend() {
       card.classList.add("listing-card", "fade-in-up");
 
       const imageUrl = item.images && item.images.length
-        ? `http://localhost:5000${item.images[0]}`
+        ? `https://twice-treasure-backend.onrender.com${item.images[0]}`
         : "images/placeholder.png";
 const currentUserId = localStorage.getItem("userId");
 
@@ -337,7 +337,7 @@ if (currentUserId && currentUserId === item.ownerId) {
 }
 async function loadVerifiedNGOs() {
   try {
-    const res = await fetch("http://localhost:5000/api/ngos");
+    const res = await fetch("https://twice-treasure-backend.onrender.com/api/ngos");
     const ngos = await res.json();
 
     const container = document.getElementById("ngoContainer");

@@ -8,7 +8,7 @@ document.getElementById("signupForm")
     const password = document.getElementById("password").value;
 
     try {
-      const res = await fetch("http://localhost:5000/api/auth/signup", {
+      const res = await fetch("https://twice-treasure-backend.onrender.com/api/auth/signup", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -30,4 +30,4 @@ document.getElementById("signupForm")
       alert("Server error");
       console.error(err);
     }
-});
+  });

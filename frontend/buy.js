@@ -1,6 +1,6 @@
 async function loadItems() {
   try {
-    const res = await fetch("http://localhost:5000/api/items");
+    const res = await fetch("https://twice-treasure-backend.onrender.com/api/items");
     const items = await res.json();
 
     const container = document.getElementById("buyContainer");
@@ -11,7 +11,7 @@ async function loadItems() {
       card.classList.add("listing-card");
 
       const imageUrl = item.images && item.images.length
-        ? `http://localhost:5000${item.images[0]}`
+        ? `https://twice-treasure-backend.onrender.com${item.images[0]}`
         : "images/placeholder.png";
 
       card.innerHTML = `
